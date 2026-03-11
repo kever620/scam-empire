@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/scam-empire/static/css/main.e6c13ad2.css",
+    "main.js": "/scam-empire/static/js/main.058a8686.js",
+    "static/js/453.acdd91a9.chunk.js": "/scam-empire/static/js/453.acdd91a9.chunk.js",
+    "index.html": "/scam-empire/index.html",
+    "main.e6c13ad2.css.map": "/scam-empire/static/css/main.e6c13ad2.css.map",
+    "main.058a8686.js.map": "/scam-empire/static/js/main.058a8686.js.map",
+    "453.acdd91a9.chunk.js.map": "/scam-empire/static/js/453.acdd91a9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.058a8686.js"
+  ]
+}
